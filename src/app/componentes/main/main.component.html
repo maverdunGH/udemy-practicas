@@ -1,0 +1,20 @@
+<br>
+<p class="container">Ciudades</p>
+<div *ngIf="showCiudad" class="container">
+    <ul *ngFor="let ciudad of ciudades">
+        <li>{{ ciudad }}</li>
+    </ul>
+</div>
+<div class="container">
+    <button class='btn btn-primary' (click)="mostrar()" *ngIf="showCiudad">Esconder cidudades</button>
+    <button class='btn btn-primary' (click)="mostrar()" *ngIf="!showCiudad">Mostrar</button>
+</div>
+<br>
+<div class="container">
+    <div [ngClass]="{'alert-primary': changeCss, 'alert-warning': !changeCss}" class="alert" role="alert">
+        Aca se ven los cambios
+    </div>
+    <div>
+        <button class="btn btn-primary" (click)="cambioCss()">Cambiar Estilo</button>
+    </div>
+</div>
